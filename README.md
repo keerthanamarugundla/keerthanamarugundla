@@ -1,7 +1,7 @@
 
 <div align="center">
 
-# 👋 Hi, I'm Keerthana!
+# 👋 Hi, I'm Keerthana Marugundla!
 
 ### ECE Student | Python Developer | Embedded Systems Enthusiast
 
